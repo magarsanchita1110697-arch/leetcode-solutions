@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/magarsanchita1110697-arch/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0905-sort-array-by-parity](https://github.com/magarsanchita1110697-arch/leetcode-solutions/tree/master/0905-sort-array-by-parity) |
 ## Two Pointers
 |  |
@@ -12,5 +13,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/magarsanchita1110697-arch/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0905-sort-array-by-parity](https://github.com/magarsanchita1110697-arch/leetcode-solutions/tree/master/0905-sort-array-by-parity) |
+## Hash Table
+|  |
+| ------- |
+| [0049-group-anagrams](https://github.com/magarsanchita1110697-arch/leetcode-solutions/tree/master/0049-group-anagrams) |
+## String
+|  |
+| ------- |
+| [0049-group-anagrams](https://github.com/magarsanchita1110697-arch/leetcode-solutions/tree/master/0049-group-anagrams) |
 <!---LeetCode Topics End-->
