@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/magarsanchita1110697-arch/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0905-sort-array-by-parity](https://github.com/magarsanchita1110697-arch/leetcode-solutions/tree/master/0905-sort-array-by-parity) |
+| [1470-shuffle-the-array](https://github.com/magarsanchita1110697-arch/leetcode-solutions/tree/master/1470-shuffle-the-array) |
 ## Two Pointers
 |  |
 | ------- |
